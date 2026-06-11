@@ -1,0 +1,9 @@
+metric,value
+raw_users_rows,2008.0
+raw_orders_rows,2008.0
+raw_behavior_rows,2008.0
+final_sample_size,2000.0
+feature_count,20.0
+high_value_ratio,0.35
+duplicate_user_id,0.0
+overall_missing_rate,0.0

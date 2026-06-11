@@ -1,0 +1,11 @@
+step,action,affected_rows
+users,去重 user_id,8
+users,异常 age 置空,5
+users,城市名标准化,370
+users,缺失 age/city 填充,100
+orders,去重 user_id,8
+orders,负消费金额置空,4
+orders,数值缺失中位数填充,30
+behavior,去重 user_id,8
+behavior,负值 view_count 置 0,3
+behavior,缺失 avg_duration 填充,40
